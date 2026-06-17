@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-[#0B1528]: #0B1528;
+  --color-luxury-gold: #D4AF37;
+  --color-luxury-gold-dark: #AA7C11;
+  --color-luxury-blue: #0A1428;
+  --color-luxury-blue-light: #152238;
+  --color-luxury-slate: #1E293B;
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif-luxury: "Cinzel", "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Base custom styles to elevate contrast and luxury feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B1528;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #AA7C11;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0A1428;
+  color: #F8FAFC;
+  font-family: var(--font-sans);
+}
+
+.luxury-gradient-text {
+  background: linear-gradient(135deg, #FFF 30%, #C5A059 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.15);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #AA7C11 100%);
+}
+
+.navy-gradient {
+  background: linear-gradient(135deg, #0B1528 0%, #050A14 100%);
+}

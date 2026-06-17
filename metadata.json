@@ -1,0 +1,6 @@
+{
+  "name": "Saya Heights",
+  "description": "Luxury mixed-use development opposite Islamia College, Danish Abad, Peshawar. Premium apartments, commercial shops, clinics, and offices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
